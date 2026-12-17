@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010900-C69C-BipartiteChoiceObstructionsBeatDoubledPropertyBInfinitelyOften",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "6b2533d1b8f76ee606e511a43c30ade0d15532d048efd734d11602d27f0b0640",
+      "source": {
+        "revision": "d5c961d47fed4fb0bda5ce7f529255813e174287",
+        "path": "README.md",
+        "sha256": "d92ae113f64f890347a5ff6686103f8f83620e0575e0968a6f69c4d53f83cceb",
+        "authors": [
+          "Paul Erdős",
+          "Arthur L. Rubin",
+          "Herbert Taylor"
+        ],
+        "locator": "Printed p. 129 (PDF p. 5), paragraph immediately after the table of exact values and bounds for the first three list sizes, remark about equality persisting for large list sizes.",
+        "prior_credit": "Erdős, Rubin and Taylor established the two-sided Property B comparison and suggested that equality at the upper bound would cease to persist. Hanson, MacGillivray and Toft later asked for strictness at every list size greater than three."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is $n(k)<2m(k)$ for arbitrarily large $k$? Equivalently, for every integer $K\\ge 2$ does there exist an integer $k\\ge K$ with $n(k)<2m(k)$? This makes precise the prediction that equality will not persist for large list sizes.\n\nErdős, Rubin and Taylor proved $m(k)\\le n(k)\\le 2m(k)$. Thus the known Property B estimates give the bounds $c\\,2^k\\sqrt{k/\\log k}\\le n(k)\\le C\\,k^2 2^k$ for some positive constants $c,C$ and all sufficiently large $k$.",
+          "title": "Erdős–Rubin–Taylor conjecture on strictness of the Property B bound for arbitrarily large list sizes",
+          "value": "This formulation asks whether strict improvements over the doubled Property B bound occur at unbounded list sizes."
+        },
+        "zh": {
+          "statement": "是否存在任意大的整数 $k$，使 $n(k)<2m(k)$？等价地，对每个整数 $K\\ge 2$，是否存在整数 $k\\ge K$ 满足 $n(k)<2m(k)$？这把原文关于上界取等不会持续的推测写成了带量词的命题。\n\nErdős、Rubin 和 Taylor 证明了 $m(k)\\le n(k)\\le 2m(k)$。由性质 B 的已知估计可得，对某些正常数 $c,C$ 及所有充分大的 $k$，有 $c\\,2^k\\sqrt{k/\\log k}\\le n(k)\\le C\\,k^2 2^k$。",
+          "title": "Erdős–Rubin–Taylor 关于任意大列表大小下性质 B 上界严格成立的猜想",
+          "value": "这个表述检验列表大小无界时，二分图的最小阶是否仍会严格低于性质 B 极小族大小的两倍。"
+        }
+      }
+    }
+  }
 }
